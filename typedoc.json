@@ -1,0 +1,6 @@
+{
+  "entryPoints": ["packages/*"],
+  "name": "@library",
+  "entryPointStrategy": "packages",
+  "includeVersion": true
+}

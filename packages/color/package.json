@@ -1,0 +1,13 @@
+{
+  "name": "@library/color",
+  "version": "0.0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "jest --verbose"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
