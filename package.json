@@ -9,7 +9,7 @@
     "lint": "turbo run lint",
     "test": "turbo run test",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "publish": "lerna publish --no-private'",
+    "publish": "lerna publish --no-private",
     "docs": "typedoc"
   },
   "packageManager": "yarn@3.6.0",
