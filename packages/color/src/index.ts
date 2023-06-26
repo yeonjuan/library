@@ -1,2 +1,2 @@
-export { hexToRgb } from "./hex-to-rgb";
+export { hexToRgb } from "./hex-to-rgb.js";
 export type * from "./types";
