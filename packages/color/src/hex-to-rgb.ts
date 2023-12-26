@@ -1,6 +1,7 @@
 import type { RGBA } from "./types";
+
 /**
- * Converts a hexadecimal color code to its corresponding RGBA representation.
+ * Convert a hexadecimal color code to its corresponding RGBA representation.
  * @param {string} hex - The hexadecimal color code to be converted.
  * @returns {RGBA} - An object containing the RGBA values.
  * @example
