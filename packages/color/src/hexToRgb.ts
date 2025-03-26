@@ -3,7 +3,7 @@ import type { RGBColor } from "./types";
 /**
  * Convert a hexadecimal color code to its corresponding RGBA representation.
  * @param {string} hex - The hexadecimal color code to be converted.
- * @returns {RGBA} - An object containing the RGBA values.
+ * @returns {RGBColor} - An object containing the RGBA values.
  * @example
  * ```
  * import { hexToRgb } from "@library/color";
