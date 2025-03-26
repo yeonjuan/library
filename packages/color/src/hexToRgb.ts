@@ -1,4 +1,4 @@
-import type { RGBA } from "./types";
+import type { RGBColor } from "./types";
 
 /**
  * Convert a hexadecimal color code to its corresponding RGBA representation.
@@ -14,7 +14,7 @@ import type { RGBA } from "./types";
  * hexToRgb("#11223344"); // { r: 17, g: 34, b: 51, a: 0.27 }
  * ```
  */
-export function hexToRgb(hex: string): RGBA {
+export function hexToRgb(hex: string): RGBColor {
   hex = hex[0] === "#" ? hex.slice(1) : hex;
   if (hex.length === 3 || hex.length === 4) {
     hex =

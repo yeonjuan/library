@@ -1,4 +1,4 @@
-import { hexToRgb } from "./hex-to-rgb";
+import { hexToRgb } from "./hexToRgb";
 
 describe("hexToRgb", () => {
   test.each([
