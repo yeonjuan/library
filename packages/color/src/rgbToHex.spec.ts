@@ -1,4 +1,4 @@
-import type { RGBColor } from "../dist";
+import type { RGBColor } from "./types";
 import { rgbToHex } from "./rgbToHex";
 
 describe("rgbToHex", () => {
