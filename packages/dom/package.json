@@ -1,0 +1,28 @@
+{
+  "name": "@library/dom",
+  "version": "0.0.5",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "types": "./dist/cjs/index.d.cts",
+  "module": "./dist/esm/index.js",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "rimraf dist && tsup --tsconfig tsconfig.build.json",
+    "test": "jest --verbose"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
