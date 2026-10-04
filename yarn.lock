@@ -898,6 +898,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@library/math@workspace:packages/math":
+  version: 0.0.0-use.local
+  resolution: "@library/math@workspace:packages/math"
+  languageName: unknown
+  linkType: soft
+
 "@library/react@workspace:packages/react":
   version: 0.0.0-use.local
   resolution: "@library/react@workspace:packages/react"

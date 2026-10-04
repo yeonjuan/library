@@ -1,0 +1,43 @@
+{
+  "name": "@library/math",
+  "version": "0.0.6",
+  "description": "A collection of math utilities for TypeScript.",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "types": "./dist/cjs/index.d.cts",
+  "module": "./dist/esm/index.js",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    }
+  },
+  "keywords": [
+    "math",
+    "typescript",
+    "utility"
+  ],
+  "homepage": "https://github.com/yeonjuan/library/tree/main/packages/math#readme",
+  "bugs": {
+    "url": "https://github.com/yeonjuan/library/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yeonjuan/library.git",
+    "directory": "packages/math"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "rimraf dist && tsup --tsconfig tsconfig.build.json",
+    "test": "vitest run"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
