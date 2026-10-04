@@ -1,6 +1,7 @@
 {
   "name": "@library/react",
   "version": "0.0.6",
+  "description": "A collection of React hooks.",
   "type": "module",
   "main": "./dist/cjs/index.cjs",
   "types": "./dist/cjs/index.d.cts",
@@ -16,6 +17,22 @@
         "default": "./dist/cjs/index.cjs"
       }
     }
+  },
+  "keywords": [
+    "react",
+    "react-hooks",
+    "hooks",
+    "typescript",
+    "utility"
+  ],
+  "homepage": "https://github.com/yeonjuan/library/tree/main/packages/react#readme",
+  "bugs": {
+    "url": "https://github.com/yeonjuan/library/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yeonjuan/library.git",
+    "directory": "packages/react"
   },
   "license": "MIT",
   "peerDependencies": {

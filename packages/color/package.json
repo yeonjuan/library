@@ -1,6 +1,7 @@
 {
   "name": "@library/color",
   "version": "0.0.6",
+  "description": "A collection of color utilities for TypeScript.",
   "type": "module",
   "main": "./dist/cjs/index.cjs",
   "types": "./dist/cjs/index.d.cts",
@@ -16,6 +17,21 @@
         "default": "./dist/cjs/index.cjs"
       }
     }
+  },
+  "keywords": [
+    "color",
+    "css",
+    "typescript",
+    "utility"
+  ],
+  "homepage": "https://github.com/yeonjuan/library/tree/main/packages/color#readme",
+  "bugs": {
+    "url": "https://github.com/yeonjuan/library/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yeonjuan/library.git",
+    "directory": "packages/color"
   },
   "license": "MIT",
   "scripts": {
