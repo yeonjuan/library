@@ -20,7 +20,7 @@
   "license": "MIT",
   "scripts": {
     "build": "rimraf dist && tsup --tsconfig tsconfig.build.json",
-    "test": "jest --verbose"
+    "test": "vitest run"
   },
   "publishConfig": {
     "access": "public"
