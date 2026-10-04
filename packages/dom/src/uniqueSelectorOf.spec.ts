@@ -80,7 +80,7 @@ describe("uniqueSelectorOf", () => {
     const el = document.querySelectorAll("span")[2] as HTMLElement;
 
     expect(uniqueSelectorOf(el)).toBe(
-      "div:nth-of-type(2) > span:nth-of-type(1)"
+      "div:nth-of-type(2) > span:nth-of-type(1)",
     );
   });
 
@@ -233,12 +233,10 @@ describe("uniqueSelectorOf", () => {
     expect(document.querySelector(selector)).toBe(span);
   });
 
-  it("should throw error when unable to generate unique selector", () => {
+  it("should return null when unable to generate unique selector", () => {
     // Create a detached element that's not in the document
     const detachedElement = document.createElement("div");
 
-    expect(() => uniqueSelectorOf(detachedElement)).toThrow(
-      "Unable to generate a unique selector for the given element"
-    );
+    expect(uniqueSelectorOf(detachedElement)).toBeNull();
   });
 });

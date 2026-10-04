@@ -51,7 +51,7 @@ export function uniqueSelectorOf(element: HTMLElement): string | null {
     // If parent exists, add nth-of-type
     if (current.parentElement) {
       const siblings = Array.from(current.parentElement.children).filter(
-        (el) => el.tagName === current!.tagName
+        (el) => el.tagName === current!.tagName,
       );
 
       if (siblings.length > 1) {
