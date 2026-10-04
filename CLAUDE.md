@@ -10,6 +10,7 @@ Current packages:
 
 - `@library/color` — hex/RGB color conversion (`hexToRgb`, `rgbToHex`, `rgbToCssString`), Node test env.
 - `@library/dom` — DOM helpers (`uniqueSelectorOf`), jsdom test env.
+- `@library/react` — React hooks (`useBoolean`, `useDisclosure`), jsdom test env, `react` peer dependency.
 
 ## Commands
 
