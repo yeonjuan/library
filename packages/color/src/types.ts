@@ -4,3 +4,10 @@ export type RGBColor = {
   b: number;
   a?: number;
 };
+
+export type HSLColor = {
+  h: number;
+  s: number;
+  l: number;
+  a?: number;
+};
