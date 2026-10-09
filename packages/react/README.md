@@ -19,6 +19,7 @@ yarn add @library/react
 ## API
 
 - [useBoolean](#useboolean)
+- [useDebounceValue](#usedebouncevalue)
 - [useDisclosure](#usedisclosure)
 - [useScrollReached](#usescrollreached)
 
@@ -35,6 +36,24 @@ setTrue(); // value becomes true
 setFalse(); // value becomes false
 toggle(); // value flips
 setValue(true); // value set explicitly
+```
+
+### useDebounceValue
+
+Debounces a changing value. Follows lodash `debounce` semantics: with `trailing` (default) the debounced value updates once `delay` ms pass without further changes; with `leading` the first change after an idle period is applied immediately. Both can be combined. With both disabled the debounced value never updates.
+
+```ts
+import { useDebounceValue } from "@library/react";
+
+const [query, setQuery] = useState("");
+const debouncedQuery = useDebounceValue(query, 300);
+// debouncedQuery updates 300ms after the user stops typing
+
+const immediate = useDebounceValue(query, 300, {
+  leading: true,
+  trailing: false,
+});
+// immediate updates on the first keystroke, then ignores changes for 300ms
 ```
 
 ### useDisclosure

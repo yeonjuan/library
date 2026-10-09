@@ -36,3 +36,10 @@ export interface UseScrollReachedReturn<
   /** Callback ref to attach to the scrollable element. */
   ref: (element: T | null) => void;
 }
+
+export interface UseDebounceValueOptions {
+  /** Update immediately on the first change after an idle period. Defaults to `false`. */
+  leading?: boolean;
+  /** Update with the latest value once `delay` ms pass without further changes. Defaults to `true`. */
+  trailing?: boolean;
+}
