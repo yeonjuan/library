@@ -22,6 +22,8 @@ yarn build          # turbo run build (--no-cache --force) across all packages
 yarn test           # turbo run test across all packages
 yarn format         # prettier --write on **/*.{ts,tsx,md}
 yarn publish        # lerna publish --no-private (bumps lerna.json + package versions, tags, publishes)
+yarn docs           # regenerate llms.txt files from TSDoc
+yarn docs:check     # fail if llms.txt files are stale
 ```
 
 Per-package (run via workspace or from the package dir):
@@ -36,7 +38,7 @@ yarn workspace @library/color build
 Notes:
 
 - `yarn lint` is wired through turbo but no package defines a `lint` script, so it is a no-op.
-- `yarn docs` runs `typedoc`, but typedoc is not in devDependencies and there is no config; treat as unsupported.
+- `yarn docs` runs `scripts/generate-llms.mjs` (TypeScript compiler API, no extra deps). It reads each package's `src/index.ts`, follows the re-exports, and renders TSDoc (summary, `@param`, `@returns`, `@example`) plus exported types into `packages/<name>/llms.txt`, root `llms.txt` (index) and root `llms-full.txt`. These files are committed; regenerate after changing any public TSDoc. `yarn docs:check` exits 1 if they are stale.
 - Vitest must be run from within a package (or via `yarn workspace`); there is no root vitest config/workspace file.
 
 ## Testing constraints

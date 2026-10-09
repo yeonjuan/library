@@ -5,13 +5,13 @@
  * @returns {string | null} - A unique query selector string that can be used with document.querySelector.
  * @example
  * ```
- * import { queryKeyOf } from "@library/dom";
+ * import { uniqueSelectorOf } from "@library/dom";
  *
  * const el = document.getElementById('myId');
- * queryKeyOf(el); // "#myId"
+ * uniqueSelectorOf(el); // "#myId"
  *
  * const el2 = document.querySelector('.unique-class');
- * queryKeyOf(el2); // ".unique-class"
+ * uniqueSelectorOf(el2); // ".unique-class"
  * ```
  */
 export function uniqueSelectorOf(element: HTMLElement): string | null {

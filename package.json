@@ -10,7 +10,8 @@
     "test": "turbo run test",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "publish": "lerna publish --no-private",
-    "docs": "typedoc"
+    "docs": "node scripts/generate-llms.mjs",
+    "docs:check": "node scripts/generate-llms.mjs --check"
   },
   "packageManager": "yarn@4.0.2",
   "devDependencies": {

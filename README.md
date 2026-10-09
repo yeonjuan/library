@@ -4,3 +4,8 @@
 - [@library/dom](./packages/dom/README.md)
 - [@library/math](./packages/math/README.md)
 - [@library/react](./packages/react/README.md)
+
+## AI reference
+
+- [llms.txt](./llms.txt) — index of every package and its exports.
+- [llms-full.txt](./llms-full.txt) — full API reference for all packages, generated from TSDoc via `yarn docs`.

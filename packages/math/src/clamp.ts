@@ -1,4 +1,5 @@
 /**
+ * Clamp a number between a lower and upper bound.
  * @param {number} value The number to clamp.
  * @param {number} min The lower bound.
  * @param {number} max The upper bound.
