@@ -12,7 +12,7 @@ npm install @library/color
 All exports are named ESM/CJS exports, importable as:
 
 ```ts
-import { hexToRgb, rgbToHex, rgbToCssString, rgbToHsl, hslToRgb } from "@library/color";
+import { hexToRgb, rgbToHex, rgbToCssString, rgbToHsl, hslToRgb, isCssRgbString, isCssHslString, isCssHexString } from "@library/color";
 ```
 
 ## API
@@ -129,6 +129,105 @@ Example:
 hslToRgb({ h: 0, s: 100, l: 50 }); // { r: 255, g: 0, b: 0 }
 hslToRgb({ h: 120, s: 100, l: 50, a: 0.5 }); // { r: 0, g: 255, b: 0, a: 0.5 }
 hslToRgb({ h: 0, s: 0, l: 50 }); // { r: 128, g: 128, b: 128 }
+```
+
+### isCssRgbString
+
+Check whether a string is a valid CSS `rgb()` / `rgba()` color.
+
+Supports both the legacy comma-separated syntax and the modern
+space-separated syntax (CSS Color Level 4), including percentage channels,
+an optional alpha value and the `none` keyword. The function name is
+case-insensitive and surrounding whitespace is ignored. Out-of-range values
+are accepted because CSS clamps them rather than rejecting them.
+
+```ts
+function isCssRgbString(value: string): boolean
+```
+
+Parameters:
+
+- `value`: The string to test.
+
+Returns: `true` if the string is a CSS rgb(a) color, otherwise `false`.
+
+Example:
+
+```ts
+import { isCssRgbString } from "@library/color";
+
+isCssRgbString("rgb(255, 0, 128)"); // true
+isCssRgbString("rgba(255, 0, 128, 0.5)"); // true
+isCssRgbString("rgb(100% 0% 50% / 50%)"); // true
+isCssRgbString("RGB(255 0 128)"); // true
+isCssRgbString("#ff0080"); // false
+isCssRgbString("rgb(255, 0)"); // false
+```
+
+### isCssHslString
+
+Check whether a string is a valid CSS `hsl()` / `hsla()` color.
+
+Supports both the legacy comma-separated syntax and the modern
+space-separated syntax (CSS Color Level 4). The hue may be a unitless number
+or an angle with a `deg`, `grad`, `rad` or `turn` unit. In the legacy syntax
+saturation and lightness must be percentages; in the modern syntax they may
+also be plain numbers, and the `none` keyword is accepted. The function name
+is case-insensitive and surrounding whitespace is ignored. Out-of-range
+values are accepted because CSS clamps them rather than rejecting them.
+
+```ts
+function isCssHslString(value: string): boolean
+```
+
+Parameters:
+
+- `value`: The string to test.
+
+Returns: `true` if the string is a CSS hsl(a) color, otherwise `false`.
+
+Example:
+
+```ts
+import { isCssHslString } from "@library/color";
+
+isCssHslString("hsl(120, 100%, 50%)"); // true
+isCssHslString("hsla(120, 100%, 50%, 0.5)"); // true
+isCssHslString("hsl(120deg 100% 50% / 50%)"); // true
+isCssHslString("HSL(0.5turn 100 50)"); // true
+isCssHslString("hsl(120, 100, 50)"); // false
+isCssHslString("rgb(0, 255, 0)"); // false
+```
+
+### isCssHexString
+
+Check whether a string is a valid CSS hexadecimal color.
+
+Accepts the `#rgb`, `#rgba`, `#rrggbb` and `#rrggbbaa` forms. The leading
+`#` is required, hex digits are case-insensitive and surrounding whitespace
+is ignored.
+
+```ts
+function isCssHexString(value: string): boolean
+```
+
+Parameters:
+
+- `value`: The string to test.
+
+Returns: `true` if the string is a CSS hex color, otherwise `false`.
+
+Example:
+
+```ts
+import { isCssHexString } from "@library/color";
+
+isCssHexString("#f00"); // true
+isCssHexString("#f00a"); // true
+isCssHexString("#FF6347"); // true
+isCssHexString("#ff634780"); // true
+isCssHexString("ff6347"); // false
+isCssHexString("#ff634"); // false
 ```
 
 ## Types

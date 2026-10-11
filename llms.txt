@@ -8,7 +8,7 @@ function is a named export from the package root.
 
 ## Packages
 
-- [@library/color](packages/color/llms.txt): A collection of color utilities for TypeScript. Exports: `hexToRgb`, `rgbToHex`, `rgbToCssString`, `rgbToHsl`, `hslToRgb`.
+- [@library/color](packages/color/llms.txt): A collection of color utilities for TypeScript. Exports: `hexToRgb`, `rgbToHex`, `rgbToCssString`, `rgbToHsl`, `hslToRgb`, `isCssRgbString`, `isCssHslString`, `isCssHexString`.
 - [@library/dom](packages/dom/llms.txt): A collection of DOM utilities for TypeScript. Exports: `uniqueSelectorOf`.
 - [@library/math](packages/math/llms.txt): A collection of math utilities for TypeScript. Exports: `clamp`.
 - [@library/react](packages/react/llms.txt): A collection of React hooks. Exports: `useBoolean`, `useDebounceValue`, `useDisclosure`, `useScrollReached`.
