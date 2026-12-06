@@ -4,6 +4,7 @@
 - [@library/dom](./packages/dom/README.md)
 - [@library/math](./packages/math/README.md)
 - [@library/react](./packages/react/README.md)
+- [@library/string](./packages/string/README.md)
 
 ## AI reference
 

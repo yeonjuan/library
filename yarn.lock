@@ -919,6 +919,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@library/string@workspace:packages/string":
+  version: 0.0.0-use.local
+  resolution: "@library/string@workspace:packages/string"
+  languageName: unknown
+  linkType: soft
+
 "@napi-rs/lzma-linux-x64-gnu@npm:1.5.1":
   version: 1.5.1
   resolution: "@napi-rs/lzma-linux-x64-gnu@npm:1.5.1"

@@ -531,3 +531,50 @@ interface UseDebounceValueOptions {
 }
 ```
 
+# @library/string
+
+> A collection of string utilities for TypeScript.
+
+Install:
+
+```console
+npm install @library/string
+```
+
+All exports are named ESM/CJS exports, importable as:
+
+```ts
+import { isNewLineCharCode } from "@library/string";
+```
+
+## API
+
+### isNewLineCharCode
+
+Check whether a character code represents a line terminator.
+
+Matches line feed (`\n`), carriage return (`\r`), line separator (U+2028)
+and paragraph separator (U+2029).
+
+```ts
+function isNewLineCharCode(code: number): boolean
+```
+
+Parameters:
+
+- `code`: The character code to test, e.g. from `String.prototype.charCodeAt`.
+
+Returns: `true` if the code is a line terminator, otherwise `false`.
+
+Example:
+
+```ts
+import { isNewLineCharCode } from "@library/string";
+
+isNewLineCharCode("\n".charCodeAt(0)); // true
+isNewLineCharCode("\r".charCodeAt(0)); // true
+isNewLineCharCode(0x2028); // true
+isNewLineCharCode(0x2029); // true
+isNewLineCharCode("a".charCodeAt(0)); // false
+```
+
